@@ -40,6 +40,6 @@ Computer Science Engineering student building end-to-end products and intelligen
  
 ## Contact
  
-[GitHub](https://github.com/Aditya43Ux)
-<!-- Add yours: · [LinkedIn](https://www.linkedin.com/in/your-handle) · [Email](mailto:your.email@example.com) -->
+[Portfolio](https://adityachoudhary.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/aditya43ux) · [GitHub](https://github.com/Aditya43Ux)
+<!-- Optional: add · [Email](mailto:your.email@example.com) -->
  
